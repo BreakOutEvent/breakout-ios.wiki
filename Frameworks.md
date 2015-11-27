@@ -5,3 +5,5 @@ Database → https://github.com/magicalpanda/MagicalRecord
 Network/REST-Api → https://github.com/AFNetworking/AFNetworking
 
 Chat-UI → https://github.com/jessesquires/JSQMessagesViewController
+
+Side Menu → https://github.com/evnaz/ENSwiftSideMenu
