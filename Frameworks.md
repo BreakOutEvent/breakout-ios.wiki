@@ -7,3 +7,5 @@ Network/REST-Api → https://github.com/AFNetworking/AFNetworking
 Chat-UI → https://github.com/jessesquires/JSQMessagesViewController
 
 Side Menu → https://github.com/evnaz/ENSwiftSideMenu
+
+Network Debugging → https://github.com/kasketis/netfox
