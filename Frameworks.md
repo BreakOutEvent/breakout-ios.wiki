@@ -9,3 +9,5 @@ Chat-UI → https://github.com/jessesquires/JSQMessagesViewController
 Side Menu → https://github.com/evnaz/ENSwiftSideMenu
 
 Network Debugging → https://github.com/kasketis/netfox
+
+Internet Reachability → https://github.com/ashleymills/Reachability.swift
