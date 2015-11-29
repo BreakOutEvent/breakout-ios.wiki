@@ -2,12 +2,12 @@
 
 We like to have a well documented code with the quick help functionality of XCode. Therefore every class and function should have a description in the following format.
 
-    /**
-    Sends an API request to 4sq for venues around a given location with an optional text search
+    /** 
+    Checks wether the current internet reachability is known (if not, start the check) and returns the current status.
     
-    :param: location    A CLLocation for the user's current location
-    :param: query       An optional search query
-    :param: completion  A closure which is called with venues, an array of FoursquareVenue objects
+    - returns: String of current reachability status (`unknown`, `wifi`, `cellular`, `not_reachable`)
     
-    :returns: No return value
+    - author: Leo Käßner
     */
+
+For more information see: https://developer.apple.com/library/ios/documentation/Xcode/Reference/xcode_markup_formatting_ref/index.html#//apple_ref/doc/uid/TP40016497-CH2-SW1
