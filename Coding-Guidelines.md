@@ -1,3 +1,8 @@
+# GIT Commits
+* Commit messages are written in english
+* Commits which are related to an issue BUT not closing it should include a referencing information in the commit message (e.g. /** Referencing #24*/)
+* Commits which are closing an issue should include the fix issue information in the commit message (e.g. /** fixes #24*/)
+
 # Class and Function descriptions
 
 We like to have a well documented code with the quick help functionality of XCode. Therefore every class and function should have a description in the following format.
