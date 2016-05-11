@@ -17,6 +17,5 @@ The Basic Structure of the App: [Structure Overview](https://github.com/BreakOut
 - [ ] Upload background location tracking data
 - [ ] Download location data for routes on the map
 
-
 - [ ] Edit own user details
 - [ ] Edit own team details
