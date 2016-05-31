@@ -20,4 +20,9 @@ The Basic Structure of the App: [Structure Overview](https://github.com/BreakOut
 - [ ] Edit own user details
 - [ ] Edit own team details
 
-.
+# Improvements for BreakOut 2017
+
+- [ ] Automated Tests
+- [ ] Feature Flags
+- [ ] Optimized Testing environment (Cooperation with Backend)
+- [ ] More intelligent Synchronizer
