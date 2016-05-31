@@ -5,17 +5,17 @@ Within this Wiki you will find all the important information to frameworks, codi
 The Basic Structure of the App: [Structure Overview](https://github.com/BreakOutEvent/breakout-ios/blob/develop/images/App_Structure_Overview.pdf)
 
 # Prioritized Feature List:
-- [ ] Upload new postings (text, location, image)
-- [ ] Download postings (text, location, image)
-- [ ] Mark challenges completed with a posting
+- [x] Upload new postings (text, location, image)
+- [x] Download postings (text, location, image)
+- [x] Mark challenges completed with a posting
 - [ ] Show challenges related to postings
 
-- [ ] Show last posting / last position of teams on a map
+- [x] Show last posting / last position of teams on a map
 
 - [ ] Download all team informations
 
-- [ ] Upload background location tracking data
-- [ ] Download location data for routes on the map
+- [x] Upload background location tracking data
+- [x] Download location data for routes on the map
 
 - [ ] Edit own user details
 - [ ] Edit own team details
